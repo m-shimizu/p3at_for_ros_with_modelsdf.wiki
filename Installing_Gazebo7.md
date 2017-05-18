@@ -16,7 +16,7 @@ And keep running following commands:
 
     hg clone https://bitbucket.org/osrf/gazebo /tmp/gazebo  
     cd /tmp/gazebo  
-    hg up gazebo7_7.6.0  
+    hg up gazebo7_7.7.0  
     mkdir build  
     cd build  
 
