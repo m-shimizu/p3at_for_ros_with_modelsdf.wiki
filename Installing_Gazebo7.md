@@ -42,6 +42,12 @@ Then test just builded gazebo7 in sound.
     gazebo ~/local/share/gazebo-7/worlds/openal.world  
 
 Could you hear "wow~"? :-)
+Now you got a sound environment, good job!
+
+## IMPORTANT!  
+AT LAST, YOU HAVE TO INSTALL AGAIN REQUIRED ROS PACKAGES FOR THIS REPOSITORY.  
+PLEASE RETURN TO THE TOP OF THIS README.MD, AND DO INSTALLATION FOR ROS PACKAGES AGAIN.  
+
 
 ## Installing Required packages  (YOU MUST INSTALL ALL OF FOLLOWING PACKAGES)
 Let's install fundamental required packages with apt-get. The reason of using Ogre version 1.9 is ROS kinetic using it. If you will use ROS, you should install ROS first without ROS embeded gazebo.  
