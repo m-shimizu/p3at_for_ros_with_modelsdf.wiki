@@ -10,9 +10,9 @@ And run following commands:
 
     sudo apt-get remove '.*gazebo.*' '.*sdformat.*' '.*ignition-math.*'    
 
-And build and Install ignition math(see below) , build and Install SDFormat(see below) .   
-The package mercurial is for hg.
-Keep running following commands:
+And build and Install ignition math and SDFormat.  
+Now you have to go below "Installing Required packages", install them and other required packages and return here.
+And keep running following commands:
 
     hg clone https://bitbucket.org/osrf/gazebo /tmp/gazebo  
     cd /tmp/gazebo  
