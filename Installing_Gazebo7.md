@@ -44,9 +44,9 @@ Then test just builded gazebo7 in sound.
 Could you hear "wow~"? :-)
 
 ## Installing Required packages  (YOU MUST INSTALL ALL OF FOLLOWING PACKAGES)
-Let's install fundamental required packages with apt-get. The reason of using Ogre version 1.8 is ROS kinetic using it. If you will use ROS, you should install ROS first without ROS embeded gazebo.  
+Let's install fundamental required packages with apt-get. The reason of using Ogre version 1.9 is ROS kinetic using it. If you will use ROS, you should install ROS first without ROS embeded gazebo.  
 
-    sudo apt-get -y install build-essential libtinyxml-dev libboost-all-dev cmake mercurial pkg-config libprotoc-dev libprotobuf-dev protobuf-compiler libqt4-dev libtar-dev libcurl4-openssl-dev libcegui-mk2-dev libopenal-dev libtbb-dev libswscale-dev libavformat-dev libavcodec-dev libogre-1.8-dev libgts-dev libltdl3-dev libxml2-dev libfreeimage-dev freeglut3-dev g++ graphviz-dev qt4-qmake qt4-dev-tools qt4-default libtinyxml2-dev ruby1.9.1 libbullet-dev libusb-1.0-0-dev  
+    sudo apt-get -y install build-essential libtinyxml-dev libboost-all-dev cmake mercurial pkg-config libprotoc-dev libprotobuf-dev protobuf-compiler libqt4-dev libtar-dev libcurl4-openssl-dev libcegui-mk2-dev libopenal-dev libtbb-dev libswscale-dev libavformat-dev libavcodec-dev libogre-1.9-dev libgts-dev libltdl3-dev libxml2-dev libfreeimage-dev freeglut3-dev g++ graphviz-dev qt4-qmake qt4-dev-tools qt4-default libtinyxml2-dev ruby1.9.1 libbullet-dev libusb-1.0-0-dev  
 
 Please check version number of the package name of libsimbody-dev and libbullet2.82-dev, if you got errors about dependence of libraries.  
 
