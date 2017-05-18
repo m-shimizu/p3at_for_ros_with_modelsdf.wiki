@@ -69,6 +69,7 @@ Please check version number of the package name of libsimbody-dev and libbullet2
     make  
     sudo make install  
     echo 'export LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH}' >> ~/.bashrc  
+    source ~/.bashrc  
     hash -r  
 ### Build and Install ignition math
 #### SEE *[Install Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  
