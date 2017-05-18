@@ -62,7 +62,7 @@ Please check version number of the package name of libsimbody-dev and libbullet2
 #### SEE *[FFPLAY binary not getting generated on compilation](http://stackoverflow.com/questions/20422051/ffmpeg-ffplay-binary-not-getting-generated-on-compilation)  
     cd /tmp
     sudo apt-get -y install yasm libsdl1.2-dev libmp3lame-dev libx264-dev  
-    (Download ffmpeg-X.Y.Z.tar.gz2 from ffmpeg home page and unzip it on $HOME)  
+    (Download ffmpeg-X.Y.Z.tar.gz2 from ffmpeg home page and unzip it on /tmp)  
     cd ffmpeg*  
     cat INSTALL.md  
     ./configure --disable-static --enable-shared --enable-gpl  
