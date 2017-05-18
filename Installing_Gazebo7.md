@@ -11,7 +11,7 @@ And run following commands:
     sudo apt-get remove '.*gazebo.*' '.*sdformat.*' '.*ignition-math.*'    
 
 And build and Install ignition math and SDFormat.  
-Now you have to go below "Installing Required packages", install them and other required packages and return here.
+Now you have to go below "Installing Required packages", install them and other required packages and return here.  
 And keep running following commands:
 
     hg clone https://bitbucket.org/osrf/gazebo /tmp/gazebo  
