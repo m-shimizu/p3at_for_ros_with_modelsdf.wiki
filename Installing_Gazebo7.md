@@ -91,3 +91,5 @@ Please check version number of the package name of libsimbody-dev and libbullet2
     cmake .. -DCMAKE_INSTALL_PREFIX=/usr  
     make -j4  
     sudo make install  
+
+#### UPDATED 18th May 2017
