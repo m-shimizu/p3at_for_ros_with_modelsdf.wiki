@@ -29,9 +29,9 @@ And continue building gazebo:
     cmake ../ -DCMAKE_INSTALL_PREFIX=${HOME}/local  
     make -j4  
     make install  
-    echo 'export LD_LIBRARY_PATH=${HOME}/local/lib/x86_64-linux-gnu:${LD_LIBRARY_PATH}' >> ~/.bashrc  
+    echo 'export LD_LIBRARY_PATH=${HOME}/local/lib:${LD_LIBRARY_PATH}' >> ~/.bashrc  
     echo 'export PATH=${HOME}/local/bin:${PATH}' >> ~/.bashrc  
-    echo 'export PKG_CONFIG_PATH=${HOME}/local/lib/x86_64-linux-gnu/pkgconfig:${PKG_CONFIG_PATH}' >> ~/.bashrc  
+    echo 'export PKG_CONFIG_PATH=${HOME}/local/lib/pkgconfig:${PKG_CONFIG_PATH}' >> ~/.bashrc  
     echo 'export CPATH=~/local/include/gazebo-7/:/usr/include/sdformat-4.1:/usr/include:/usr/include/ignition/math2:/usr/loccal/include' >> ~/.bashrc  
     echo 'source ~/local/share/gazebo/setup.sh' >> ~/.bashrc  
 
