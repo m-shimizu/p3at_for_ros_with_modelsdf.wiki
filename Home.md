@@ -1,7 +1,7 @@
 Welcome to the p3at_for_ros_with_modelsdf wiki!
 
 ## Installing Gazebo7 with sound function
-See [here](https://github.com/m-shimizu/p3at_for_ros_with_modelsdf/wiki/Installing_Gazebo7)
+See [here](Installing_Gazebo7)
 
 ## Communication Diagram between Gazebo plugins and ROS nodes.
 ROS and Gazebo can not speak and hear each other in their native topic.  
