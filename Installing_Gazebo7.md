@@ -1,7 +1,8 @@
-# Building Gazebo from source  
-This document is a memo for installing Gazebo7 on clean installed Ubuntu 16.04LTS.  
+# Building Gazebo from source to use a sound function in it.  
+This document is a memo for installing Gazebo7 from source to use sound in the virtual environment.  
+Followings were checked with a clean installed Ubuntu 16.04LTS.  
 
-## Building Gazebo  to use sound in it!
+## Building Gazebo to use sound in it!
 At first you should read *[the page for installing Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  .  
 If you want to use this compiled gazebo7 with ROS, you should set the target directory for installing the compiled gazebo7 as "${HOME)/local" instead of "/usr". Because a binary gazebo7 will be installed at installing ros-kinetic-gazebo-ros-pkgs, the binary gazebo7 must conflict with the compiled gazebo7.    
 
