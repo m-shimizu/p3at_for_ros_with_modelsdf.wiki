@@ -36,7 +36,8 @@ And continue building gazebo:
     echo 'export CPATH=~/local/include/gazebo-7/:/usr/include/sdformat-4.1:/usr/include:/usr/include/ignition/math2:/usr/loccal/include' >> ~/.bashrc  
     echo 'source ~/local/share/gazebo/setup.sh' >> ~/.bashrc  
 
-Then test just builded gazebo7 in sound.
+Then test just builded gazebo7 in sound.  
+!! WARNING : TURN SPEAKER VOLUME DOWN (at least lower than middle) !!  
 
     source ~/.bashrc  
     sed -i "s/mp3/wav/"  ~/local/share/gazebo-7/worlds/openal.world 
