@@ -109,4 +109,6 @@ A summary to do.
     make -j4  
     sudo make install  
 
+### !!RETURN FOR BUILDING GAZEBO FROM SOURCE!!
+
 #### UPDATED 18th May 2017
