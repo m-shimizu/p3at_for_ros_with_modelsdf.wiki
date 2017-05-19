@@ -3,7 +3,7 @@ This document is a memo for installing Gazebo7 from source to use sound in the v
 Followings were checked with a clean installed Ubuntu 16.04LTS.  
 
 ## Building Gazebo to use sound in it!
-At first you should read *[the page for installing Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  .  
+SEE ALSO: [the page for installing Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  
 If you want to use this compiled gazebo7 with ROS, you should set the target directory for installing the compiled gazebo7 as "${HOME)/local" instead of "/usr". Because a binary gazebo7 will be installed at installing ros-kinetic-gazebo-ros-pkgs, the binary gazebo7 must conflict with the compiled gazebo7.    
 
 To build gazebo, a  terminal WITHOUT "source /opt/local/ros/kinetic/setup.sh" should be prepared.  
@@ -12,7 +12,7 @@ And run following commands:
     sudo apt-get remove '.*gazebo.*' '.*sdformat.*' '.*ignition-math.*'    
 
 And build and Install ignition math and SDFormat.  
-Now you have to go below "[Installing Required packages](Installing_Gazebo7#installing-required-packages--you-must-install-all-of-following-packages)", install them and other required packages and return here.  
+Now you have to go below "[Installing Required packages](#installing-required-packages--you-must-install-all-of-following-packages)", install them and other required packages and return here.  
 And keep running following commands:
 
     hg clone https://bitbucket.org/osrf/gazebo /tmp/gazebo  
@@ -58,15 +58,19 @@ Let's install fundamental required packages with apt-get. The reason of using Og
 Please check version number of the package name of libsimbody-dev and libbullet2.82-dev, if you got errors about dependence of libraries.  
 
 ### Installing IGNITION-TRANSPORT-DEV  
-#### SEE *[Install libignition-transport-dev](http://ignition-transport.readthedocs.io/en/rtd/installation/installation.html?highlight=re)  
+SEE ALSO: [Install libignition-transport-dev](http://ignition-transport.readthedocs.io/en/rtd/installation/installation.html?highlight=re)  
+A summary to do.  
+
     sudo sh -c 'echo "deb http://packages.osrfoundation.org/gazebo/ubuntu-stable `lsb_release -cs` main" > /etc/apt/sources.list.d/gazebo-stable.list'  
     wget http://packages.osrfoundation.org/gazebo.key -O - | sudo apt-key add -  
     sudo apt-get update  
     sudo apt-get -y install libignition-transport0-dev libignition-transport-dev  
 ### Build and Install FFMPEG  
-#### SEE *[Download FFmpeg](http://ffmpeg.org/download.html)  
-#### SEE *[Compiling ffmpeg](https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu)  
-#### SEE *[FFPLAY binary not getting generated on compilation](http://stackoverflow.com/questions/20422051/ffmpeg-ffplay-binary-not-getting-generated-on-compilation)  
+SEE ALSO: [Download FFmpeg](http://ffmpeg.org/download.html)  
+SEE ALSO: [Compiling ffmpeg](https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu)  
+SEE ALSO: [FFPLAY binary not getting generated on compilation](http://stackoverflow.com/questions/20422051/ffmpeg-ffplay-binary-not-getting-generated-on-compilation)  
+A summary to do.  
+
     cd /tmp
     sudo apt-get -y install yasm libsdl1.2-dev libmp3lame-dev libx264-dev  
     (Download ffmpeg-X.Y.Z.tar.bz2 from ffmpeg home page and unzip it on /tmp)  
@@ -79,7 +83,9 @@ Please check version number of the package name of libsimbody-dev and libbullet2
     source ~/.bashrc  
     hash -r  
 ### Build and Install ignition math
-#### SEE *[Install Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  
+SEE ALSO: [Install Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  
+A summary to do.  
+
     hg clone https://bitbucket.org/ignitionrobotics/ign-math /tmp/ign-math  
     cd /tmp/ign-math  
     hg up ign-math2
@@ -89,7 +95,9 @@ Please check version number of the package name of libsimbody-dev and libbullet2
     make -j4  
     sudo make install  
 ### Build and Install SDFormat
-#### SEE *[Install Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  
+SEE ALSO: [Install Gazebo from source](http://gazebosim.org/tutorials?tut=install_from_source&cat=install)  
+A summary to do.  
+
     hg clone https://bitbucket.org/osrf/sdformat /tmp/sdformat  
     cd /tmp/sdformat
     hg up sdformat4_4.2.0
