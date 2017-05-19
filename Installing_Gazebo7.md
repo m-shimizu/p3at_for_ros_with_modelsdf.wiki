@@ -73,7 +73,9 @@ A summary to do.
 
     cd /tmp
     sudo apt-get -y install yasm libsdl1.2-dev libmp3lame-dev libx264-dev  
-    (Download ffmpeg-X.Y.Z.tar.bz2 from ffmpeg home page and unzip it on /tmp)  
+
+Download ffmpeg-X.Y.Z.tar.bz2 from ffmpeg home page and unzip it on /tmp .  
+
     cd ffmpeg*  
     cat INSTALL.md  
     ./configure --disable-static --enable-shared --enable-gpl  
